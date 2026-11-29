@@ -32,6 +32,7 @@
         ]
     },
     "criticality": "unable-to-assess",
+    "category": ["food"],
     "code": {
         "coding": [
             {

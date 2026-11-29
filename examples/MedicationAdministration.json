@@ -1,0 +1,96 @@
+{
+  "resourceType": "MedicationAdministration",
+  "id": "CML.MED.EXECUTION.5479776-1",
+  "meta": {
+    "profile": [
+      "http://hdp.fhir.health.gov.il/StructureDefinition/il-hdp-medication-administration",
+      "http://fhir.dgmc.health.gov.il/StructureDefinition/medication-administration"
+    ],
+    "security": [
+      {
+        "system": "http://fhir.health.gov.il/cs/il-hdp-information-buckets",
+        "code": "medications",
+        "display": "תרופות"
+      }
+    ]
+  },
+  "extension": [
+    {
+      "url": "http://fhir.health.gov.il/StructureDefinition/ext-medication-recorded-time",
+      "valueDateTime": "2026-09-15T08:28:00+03:00"
+    }
+  ],
+  "identifier": [
+    {
+      "system": "http://fhir.b-zion.health.gov.il/identifier/cml-med-execution",
+      "value": "5479776-1"
+    }
+  ],
+  "status": "completed",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://fhir.b-zion.health.gov.il/cs/cml-internal-drug-code",
+        "code": "1234",
+        "display": "drug-example-int",
+        "userSelected": true
+      },
+      {
+        "system": "http://www.whocc.no/atc",
+        "code": "N02BB02",
+        "userSelected": false
+      },
+      {
+        "system": "http://fhir.b-zion.health.gov.il/cs/cml-external-drug-code",
+        "code": "5678",
+        "userSelected": false
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/PAT.123"
+  },
+  "context": {
+    "reference": "Encounter/CML.321"
+  },
+  "effectiveDateTime": "2026-09-15T08:30:00+03:00",
+  "performer": [
+    {
+      "actor": {
+        "reference": "Practitioner/CML.123456"
+      },
+      "function": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/med-admin-perform-function",
+            "code": "performer",
+            "display": "Performer"
+          }
+        ]
+      }
+    }
+  ],
+  "dosage": {
+    "text": "50 mg IV",
+    "route": {
+      "coding": [
+        {
+          "system": "http://fhir.b-zion.health.gov.il/cs/cml-med-route",
+          "code": "101",
+          "display": "IV"
+        },
+        {
+          "system": "http://snomed.info/sct",
+          "code": "47625008",
+          "display": "Intravenous route"
+        }
+      ]
+    },
+    "dose": {
+      "value": 50,
+      "unit": "milligram",
+      "system": "http://unitsofmeasure.org",
+      "code": "mg"
+    }
+  }
+}

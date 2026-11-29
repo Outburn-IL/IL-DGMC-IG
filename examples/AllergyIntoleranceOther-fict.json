@@ -30,6 +30,7 @@
     ]
   },
   "criticality": "high",
+  "category": ["food"],
   "code": {
     "coding": [
       {
