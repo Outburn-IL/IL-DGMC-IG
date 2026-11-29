@@ -30,6 +30,7 @@
     ]
   },
   "criticality": "low",
+  "category": ["environment"],
   "code": {
     "coding": [
       {

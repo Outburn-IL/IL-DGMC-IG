@@ -27,6 +27,7 @@ Alias: $ext-med-order-protocol-desc = http://fhir.dgmc.health.gov.il/StructureDe
 Alias: $ext-med-started-pregnancy-week = http://fhir.dgmc.health.gov.il/StructureDefinition/ext-medication-started-pregnancy-week
 Alias: $ext-related-responsibility-scope = http://fhir.dgmc.health.gov.il/StructureDefinition/ext-related-responsibility-scope
 Alias: $ext-related-relationship-type = http://fhir.dgmc.health.gov.il/StructureDefinition/ext-related-relationship-type
+Alias: $ext-medication-recorded-time = http://fhir.health.gov.il/StructureDefinition/ext-medication-recorded-time
 
 
 // CodeSystems
@@ -86,6 +87,11 @@ Alias: $vsMedCourseOfTherapyType = http://fhir.dgmc.health.gov.il/ValueSet/dgmc-
 Alias: $vsIlCoreMedCourseOfTherapyType = http://fhir.health.gov.il/ValueSet/il-core-medication-course-of-therapy-type
 Alias: $vsRelatedResponsibilityScope = http://fhir.dgmc.health.gov.il/ValueSet/nmr-related-responsibility-scope
 Alias: $vsRelatedRelationshipType = http://fhir.dgmc.health.gov.il/ValueSet/nmr-related-relationship-type
+Alias: $vsCmlMedExecutionUri =          http://fhir.dgmc.health.gov.il/ValueSet/cml-med-execution-uri
+Alias: $vsCmlMedOrderProtocolUri =      http://fhir.dgmc.health.gov.il/ValueSet/cml-med-order-protocol-uri
+Alias: $vsCmlMedGroupOrderUri =         http://fhir.dgmc.health.gov.il/ValueSet/cml-med-group-order-uri
+Alias: $vsCmlMedRouteUri =              http://fhir.dgmc.health.gov.il/ValueSet/cml-med-route-uri
+Alias: $vsCmlNotAdministeredReasonUri = http://fhir.dgmc.health.gov.il/ValueSet/cml-not-administered-reason-uri
 Alias: $vsAdUserUri =                   http://fhir.dgmc.health.gov.il/ValueSet/ad-username-uri
 Alias: $vsNmrCaseIdUri =                http://fhir.dgmc.health.gov.il/ValueSet/nmr-case-number-uri
 Alias: $vsDietPrefUri =                 http://fhir.dgmc.health.gov.il/ValueSet/encounter-diet-pref-uri

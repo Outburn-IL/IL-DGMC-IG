@@ -16,7 +16,7 @@ Description: "Profile on IL-Core-PractitionerRole by DGMC"
 * extension[Permission].url 1..1
 * extension[Permission].url = $ext-permission (exactly)
 * extension[Permission].valueCode 1..1
-* code 1..2
+* code 1..*
 * code.coding
   * system 1..1
   * system = "http://fhir.dgmc.health.gov.il/cs/cml-sector" (exactly)
@@ -30,21 +30,6 @@ Description: "Profile on IL-Core-PractitionerRole by DGMC"
   * code = #19 (exactly)
   * display = "סטאז'ר" (exactly)
 
-* location 0..*
+* organization.reference 1..1
 
-// * code contains cml-sector 1..2
-// * code[cml-sector].coding
-//   * system 1..1
-//   * system = "http://fhir.dgmc.health.gov.il/cs/cml-sector" (exactly)
-// //   * code = #1 (exactly)
-//   * display 1..1
-// * code[cml-sector] ^slicing.discriminator[0].type = #value
-// * code[cml-sector] ^slicing.discriminator[0].path = "coding.system"
-// * code[cml-sector] ^slicing.discriminator[1].type = #value
-// * code[cml-sector] ^slicing.discriminator[1].path = "coding.code"
-// * code[cml-sector] ^slicing.rules = #open
-// * code[cml-sector] contains intern 0..1
-// * code[cml-sector][intern].coding
-//   * code = #19 (exactly)
-//   * display 1..1
-//   * display = "סטאז'ר" (exactly)
+* location 0..*

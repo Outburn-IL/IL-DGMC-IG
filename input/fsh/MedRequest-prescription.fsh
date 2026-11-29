@@ -9,6 +9,10 @@ Description: "DGMC Medication Request for Prescription"
 
 * identifier.system from $vsCmlMedPrescriptionUri (required)
 
+* category contains dgmc 0..*
+* category[dgmc] ^patternCodeableConcept.coding[0].system = "http://fhir.dgmc.health.gov.il/cs/prescription-category"
+// * category[dgmc].coding.system = "http://fhir.dgmc.gov.il/cs/prescription-category" (exactly)
+
 * medicationCodeableConcept.coding ^slicing.discriminator.type = #value
 * medicationCodeableConcept.coding ^slicing.discriminator.path = "system"
 * medicationCodeableConcept.coding ^slicing.rules = #open
