@@ -31,6 +31,15 @@
           "display": "Community Care/HMO"
         }
       ]
+    },
+    {
+      "coding": [
+        {
+          "system": "http://fhir.dgmc.health.gov.il/cs/prescription-category",
+          "code": "1",
+          "display": "מרשם לשחרור"
+        }
+      ]
     }
   ],
   "medicationCodeableConcept": {
