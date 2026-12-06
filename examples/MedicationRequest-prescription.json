@@ -35,7 +35,7 @@
     {
       "coding": [
         {
-          "system": "http://fhir.dgmc.gov.il/cs/prescription-category",
+          "system": "http://fhir.dgmc.health.gov.il/cs/prescription-category",
           "code": "1",
           "display": "מרשם לשחרור"
         }
